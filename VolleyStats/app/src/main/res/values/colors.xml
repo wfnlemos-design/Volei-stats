@@ -1,0 +1,10 @@
+
+<resources>
+    <color name="rot_none">#9E9E9E</color>
+    <color name="rot1">#F44336</color>
+    <color name="rot2">#E91E63</color>
+    <color name="rot3">#9C27B0</color>
+    <color name="rot4">#3F51B5</color>
+    <color name="rot5">#009688</color>
+    <color name="rot6">#FF9800</color>
+</resources>

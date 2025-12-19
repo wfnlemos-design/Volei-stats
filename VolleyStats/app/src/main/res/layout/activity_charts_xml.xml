@@ -1,0 +1,57 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:title="Gráficos de Desempenho"/>
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupSetFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:singleSelection="true">
+        <com.google.android.material.chip.Chip android:id="@+id/chipTodos" android:text="Todos"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipSet1" android:text="Set 1"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipSet2" android:text="Set 2"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipSet3" android:text="Set 3"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipSet4" android:text="Set 4"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipSet5" android:text="Set 5"/>
+    </com.google.android.material.chip.ChipGroup>
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupRotationFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:singleSelection="true">
+        <com.google.android.material.chip.Chip android:id="@+id/chipRotTodas" android:text="Todas"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipRot1" android:text="R1"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipRot2" android:text="R2"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipRot3" android:text="R3"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipRot4" android:text="R4"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipRot5" android:text="R5"/>
+        <com.google.android.material.chip.Chip android:id="@+id/chipRot6" android:text="R6"/>
+    </com.google.android.material.chip.ChipGroup>
+
+    <com.github.mikephil.charting.charts.BarChart
+        android:id="@+id/barChart"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"/>
+
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnEquipe" android:text="Equipe"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnProximoJog" android:text="Próximo atleta"/>
+    </LinearLayout>
+
+    <com.github.mikephil.charting.charts.PieChart
+        android:id="@+id/pieChart"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"/>
+</LinearLayout>
